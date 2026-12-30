@@ -1,0 +1,22 @@
+# Java compiled files
+bin/
+*.class
+
+# Eclipse settings
+.settings/
+
+# Build files
+build/
+target/
+
+# Log files
+*.log
+
+# Personal secrets
+.env
+*.env
+config-secret.properties
+
+# Windows
+Thumbs.db
+.DS_Store
