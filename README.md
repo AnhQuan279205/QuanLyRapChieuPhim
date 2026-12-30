@@ -1,10 +1,8 @@
 🎬 PHẦN MỀM QUẢN LÝ RẠP CHIẾU PHIM
 
-Nhóm 4 - DH23TIN09 - Nam Cần Thơ University
+DH23TIN09 - Nam Cần Thơ University
 
 Nguyễn Viết Anh Quân - 237736
-
-Dương Hoà Phát - 237576
 
 
 
