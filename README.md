@@ -1,7 +1,7 @@
 # 🎬 PHẦN MỀM QUẢN LÝ RẠP CHIẾU PHIM
+Nam Can Tho University - DH23TIN09 - Nguyễn Viết Anh Quân - 237736
 
 ## 📌 1. GIỚI THIỆU ĐỀ TÀI
-
 **Phần mềm Quản lý Rạp Chiếu Phim (Cinema Management System)** là ứng dụng desktop được xây dựng nhằm hỗ trợ quản lý và vận hành các hoạt động cơ bản của một rạp chiếu phim.
 
 Hệ thống được phát triển bằng ngôn ngữ Java, sử dụng thư viện Java Swing để xây dựng giao diện đồ họa và Microsoft SQL Server để lưu trữ, quản lý dữ liệu.
@@ -19,24 +19,7 @@ Phần mềm tập trung vào việc số hóa các nghiệp vụ quản lý phi
 - Vận dụng kiến thức lập trình hướng đối tượng, Java Swing, JDBC và cơ sở dữ liệu quan hệ vào một sản phẩm thực tế.
 
 ---
-
-## 👨‍🎓 2. THÔNG TIN SINH VIÊN
-
-| Thông tin          | Nội dung                                 |
-| ------------------ | ---------------------------------------- |
-| Trường             | Đại học Nam Cần Thơ                      |
-| Tên tiếng Anh      | Nam Can Tho University                   |
-| Khoa               | Công nghệ thông tin                      |
-| Lớp                | DH23TIN09                                |
-| Họ và tên          | Nguyễn Viết Anh Quân                     |
-| MSSV               | 237736                                   |
-| Đề tài             | Xây dựng phần mềm quản lý rạp chiếu phim |
-| Ngôn ngữ lập trình | Java                                     |
-| Nền tảng           | Java Desktop Application                 |
-
----
-
-## ⚙️ 3. CÔNG NGHỆ SỬ DỤNG
+## ⚙️ 2. CÔNG NGHỆ SỬ DỤNG
 
 | Công nghệ             | Vai trò                           |
 | --------------------- | --------------------------------- |
@@ -57,8 +40,7 @@ Phần mềm tập trung vào việc số hóa các nghiệp vụ quản lý phi
 - **Database:** Lưu trữ dữ liệu và hỗ trợ truy vấn thông qua JDBC.
 
 ---
-
-## 🗂️ 4. CẤU TRÚC DỰ ÁN
+## 🗂️ 3. CẤU TRÚC DỰ ÁN
 
 ```text
 QuanLyRapChieuPhim/
@@ -118,10 +100,8 @@ QuanLyRapChieuPhim/
 ```
 
 ---
-
-## 🛠️ 5. HƯỚNG DẪN CÀI ĐẶT VÀ CHẠY DỰ ÁN
-
-### 5.1. Yêu cầu hệ thống
+## 🛠️ 4. HƯỚNG DẪN CÀI ĐẶT VÀ CHẠY DỰ ÁN
+### 4.1. Yêu cầu hệ thống
 
 Trước khi chạy ứng dụng, cần chuẩn bị:
 
@@ -131,7 +111,7 @@ Trước khi chạy ứng dụng, cần chuẩn bị:
 - SQL Server Management Studio (SSMS).
 - Microsoft JDBC Driver for SQL Server.
 
-### 5.2. Clone dự án từ GitHub
+### 4.2. Clone dự án từ GitHub
 
 Mở PowerShell hoặc Terminal và chạy:
 
@@ -145,7 +125,7 @@ Di chuyển vào thư mục dự án:
 cd QuanLyRapChieuPhim
 ```
 
-### 5.3. Tạo cơ sở dữ liệu
+### 4.3. Tạo cơ sở dữ liệu
 
 1. Mở SQL Server Management Studio.
 2. Kết nối đến SQL Server.
@@ -153,7 +133,7 @@ cd QuanLyRapChieuPhim
 4. Thực thi toàn bộ script để tạo cơ sở dữ liệu và các bảng cần thiết.
 5. Kiểm tra cơ sở dữ liệu `QLRapChieuPhim` đã được tạo thành công.
 
-### 5.4. Cấu hình kết nối SQL Server
+### 4.4. Cấu hình kết nối SQL Server
 
 Mở file:
 
@@ -175,7 +155,7 @@ String password = "YOUR_SQL_PASSWORD";
 
 **Lưu ý:** Đây là ví dụ cấu hình. Hãy giữ nguyên cấu trúc kết nối thực tế của dự án và điều chỉnh máy chủ, cổng, phương thức xác thực cho phù hợp với SQL Server đang sử dụng.
 
-### 5.5. Mở dự án bằng Eclipse
+### 4.5. Mở dự án bằng Eclipse
 
 1. Khởi động Eclipse IDE.
 2. Chọn `File` → `Import`.
@@ -186,8 +166,7 @@ String password = "YOUR_SQL_PASSWORD";
 7. Chạy file `src/Main/Main.java`.
 
 ---
-
-## 🔐 6. BẢO MẬT VÀ LƯU Ý
+## 🔐 5. BẢO MẬT VÀ LƯU Ý
 
 - Không công khai mật khẩu SQL Server hoặc thông tin đăng nhập cá nhân.
 - Không đưa API Key hoặc thông tin bí mật vào mã nguồn công khai.
@@ -196,8 +175,7 @@ String password = "YOUR_SQL_PASSWORD";
 - Đảm bảo JDBC Driver tương thích với phiên bản Java đang sử dụng.
 
 ---
-
-## 🚀 7. ĐỊNH HƯỚNG PHÁT TRIỂN
+## 🚀 6. ĐỊNH HƯỚNG PHÁT TRIỂN
 
 Một số chức năng có thể được nghiên cứu và tích hợp trong các phiên bản tiếp theo:
 
@@ -208,15 +186,3 @@ Một số chức năng có thể được nghiên cứu và tích hợp trong c
 - Bổ sung báo cáo doanh thu trực quan.
 - Hỗ trợ xuất hóa đơn PDF.
 - Nghiên cứu phát triển phiên bản quản lý rạp chiếu phim trên nền tảng Web.
-
----
-
-## 👨‍💻 8. TÁC GIẢ
-
-\<p align="center">
-&#x20; \*\*© 2026 Nguyễn Viết Anh Quân - DH23TIN09\*\*
-&#x20; \<br>
-&#x20; Nam Can Tho University
-&#x20; \<br>
-&#x20; \*Cinema Management System\*
-\</p>
